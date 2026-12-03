@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "mode": "official",
-  "asOf": "2026-12-03",
-  "updatedAt": "2026-12-03T02:41:07.231807+09:00",
+  "asOf": "2026-12-04",
+  "updatedAt": "2026-12-04T06:49:34.203460+09:00",
   "districtCode": "48720",
   "complexes": [
     {
@@ -20,7 +20,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -44,7 +44,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -68,7 +68,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -92,7 +92,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -116,7 +116,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -140,7 +140,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -164,7 +164,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -188,7 +188,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -212,7 +212,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -236,7 +236,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -260,7 +260,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -284,7 +284,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -776,7 +776,7 @@
       "canceled": false
     },
     {
-      "id": "c32c0f454ec07d4b9ace-40",
+      "id": "fc9bb776ceb016563e65-40",
       "complexId": "n-094e2ac58ff4269e0a29",
       "legalDongCode": "4872025023",
       "date": "2026-09-22",
@@ -860,7 +860,7 @@
       "canceled": false
     },
     {
-      "id": "c6264785522bba88785d-47",
+      "id": "b6ab4ce233c732b62f7c-47",
       "complexId": "n-5eaba9c213d193181d5f",
       "legalDongCode": "4872025021",
       "date": "2026-11-20",
@@ -916,6 +916,18 @@
       "priceManwon": 18200,
       "floor": "7",
       "buildYear": 2014,
+      "dealingType": "직거래",
+      "canceled": false
+    },
+    {
+      "id": "e003f6834cdbe6a41247-52",
+      "complexId": "n-f80dc2018cfe0c142f6e",
+      "legalDongCode": "4872025023",
+      "date": "2026-12-03",
+      "area": 84.976,
+      "priceManwon": 12000,
+      "floor": "2",
+      "buildYear": 2008,
       "dealingType": "직거래",
       "canceled": false
     }
