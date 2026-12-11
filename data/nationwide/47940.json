@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "mode": "official",
-  "asOf": "2026-12-10",
-  "updatedAt": "2026-12-10T19:36:45.184261+09:00",
+  "asOf": "2026-12-11",
+  "updatedAt": "2026-12-11T20:54:01.833515+09:00",
   "districtCode": "47940",
   "complexes": [
     {
@@ -20,7 +20,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -32,19 +32,7 @@
   ],
   "trades": [
     {
-      "id": "28c9c32422b8e18d7a22-0",
-      "complexId": "n-9267ee83509f8d263f3d",
-      "legalDongCode": "4794025025",
-      "date": "2025-12-11",
-      "area": 47.1,
-      "priceManwon": 20200,
-      "floor": "3",
-      "buildYear": 1982,
-      "dealingType": "중개거래",
-      "canceled": false
-    },
-    {
-      "id": "abfe6d9779984830b580-1",
+      "id": "abfe6d9779984830b580-0",
       "complexId": "n-9267ee83509f8d263f3d",
       "legalDongCode": "4794025025",
       "date": "2026-01-21",
@@ -56,7 +44,7 @@
       "canceled": false
     },
     {
-      "id": "1c545f2adfffd2aa4b28-2",
+      "id": "1c545f2adfffd2aa4b28-1",
       "complexId": "n-9267ee83509f8d263f3d",
       "legalDongCode": "4794025025",
       "date": "2026-07-31",
