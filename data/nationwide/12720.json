@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "mode": "official",
-  "asOf": "2026-12-11",
-  "updatedAt": "2026-12-11T20:41:36.504080+09:00",
+  "asOf": "2026-12-12",
+  "updatedAt": "2026-12-12T20:59:12.836422+09:00",
   "districtCode": "12720",
   "complexes": [
     {
@@ -20,7 +20,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -44,7 +44,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -68,7 +68,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -92,7 +92,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -116,7 +116,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -140,7 +140,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -164,7 +164,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -188,7 +188,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -212,7 +212,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -236,7 +236,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -260,7 +260,31 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
+      "sources": [
+        {
+          "label": "국토교통부 공식 실거래",
+          "url": "https://www.data.go.kr/data/15126468/openapi.do"
+        }
+      ],
+      "note": "공식 거래의 지역·법정동·명칭·지번 기준. 세대수는 확인되지 않았습니다."
+    },
+    {
+      "id": "n-198cadbd29aaddc28fbe",
+      "name": "송제",
+      "aliases": [
+        "송제"
+      ],
+      "region": "전남광주통합특별시 곡성군",
+      "districtCode": "12720",
+      "legalDongCode": "1272025021",
+      "legalDong": "곡성읍 읍내리",
+      "jibuns": [
+        "721-1"
+      ],
+      "households": null,
+      "verification": "api-identity",
+      "checkedAt": "2026-12-12",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -668,7 +692,19 @@
       "canceled": false
     },
     {
-      "id": "099fc9b4a03d672eaff6-33",
+      "id": "b690fbf81a1adf9b7b93-33",
+      "complexId": "n-198cadbd29aaddc28fbe",
+      "legalDongCode": "1272025021",
+      "date": "2026-12-03",
+      "area": 58.8,
+      "priceManwon": 5800,
+      "floor": "5",
+      "buildYear": 1985,
+      "dealingType": "중개거래",
+      "canceled": false
+    },
+    {
+      "id": "099fc9b4a03d672eaff6-34",
       "complexId": "n-55483b75497880eff082",
       "legalDongCode": "1272037022",
       "date": "2026-12-05",
@@ -680,7 +716,7 @@
       "canceled": false
     },
     {
-      "id": "0fdd77229eacfd729245-34",
+      "id": "0fdd77229eacfd729245-35",
       "complexId": "n-6e111cbdc92ddcb30d92",
       "legalDongCode": "1272025021",
       "date": "2026-12-03",
