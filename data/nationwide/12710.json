@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "mode": "official",
-  "asOf": "2026-12-13",
-  "updatedAt": "2026-12-13T18:47:31.316566+09:00",
+  "asOf": "2026-12-14",
+  "updatedAt": "2026-12-14T19:06:33.176710+09:00",
   "districtCode": "12710",
   "complexes": [
     {
@@ -20,31 +20,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-13",
-      "sources": [
-        {
-          "label": "국토교통부 공식 실거래",
-          "url": "https://www.data.go.kr/data/15126468/openapi.do"
-        }
-      ],
-      "note": "공식 거래의 지역·법정동·명칭·지번 기준. 세대수는 확인되지 않았습니다."
-    },
-    {
-      "id": "n-56c9e90da464b81484b9",
-      "name": "담양양우내안애퍼스트힐1단지",
-      "aliases": [
-        "담양양우내안애퍼스트힐1단지"
-      ],
-      "region": "전남광주통합특별시 담양군",
-      "districtCode": "12710",
-      "legalDongCode": "1271025039",
-      "legalDong": "담양읍 담빛리",
-      "jibuns": [
-        "345"
-      ],
-      "households": null,
-      "verification": "api-identity",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -68,7 +44,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -92,7 +68,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -116,7 +92,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -140,7 +116,31 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        {
+          "label": "국토교통부 공식 실거래",
+          "url": "https://www.data.go.kr/data/15126468/openapi.do"
+        }
+      ],
+      "note": "공식 거래의 지역·법정동·명칭·지번 기준. 세대수는 확인되지 않았습니다."
+    },
+    {
+      "id": "n-56c9e90da464b81484b9",
+      "name": "담양양우내안애퍼스트힐1단지",
+      "aliases": [
+        "담양양우내안애퍼스트힐1단지"
+      ],
+      "region": "전남광주통합특별시 담양군",
+      "districtCode": "12710",
+      "legalDongCode": "1271025039",
+      "legalDong": "담양읍 담빛리",
+      "jibuns": [
+        "345"
+      ],
+      "households": null,
+      "verification": "api-identity",
+      "checkedAt": "2026-12-14",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -164,7 +164,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -188,7 +188,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -212,7 +212,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -236,7 +236,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -260,7 +260,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -284,19 +284,7 @@
       "canceled": false
     },
     {
-      "id": "8fa4009df1d73bd699f9-1",
-      "complexId": "n-56c9e90da464b81484b9",
-      "legalDongCode": "1271025039",
-      "date": "2025-12-14",
-      "area": 84.9731,
-      "priceManwon": 30000,
-      "floor": "7",
-      "buildYear": 2020,
-      "dealingType": "중개거래",
-      "canceled": false
-    },
-    {
-      "id": "f14d581cf54eccd1e3b1-2",
+      "id": "f14d581cf54eccd1e3b1-1",
       "complexId": "n-278b318a55c8811fa46b",
       "legalDongCode": "1271025025",
       "date": "2026-01-19",
@@ -308,7 +296,7 @@
       "canceled": false
     },
     {
-      "id": "242158148bfec21b4af9-3",
+      "id": "242158148bfec21b4af9-2",
       "complexId": "n-fabdc68be00ef0c17320",
       "legalDongCode": "1271025025",
       "date": "2026-01-30",
@@ -320,7 +308,7 @@
       "canceled": false
     },
     {
-      "id": "48b6ce94ccdd0580abc7-4",
+      "id": "48b6ce94ccdd0580abc7-3",
       "complexId": "n-c860bd1c06c7862a9e86",
       "legalDongCode": "1271025025",
       "date": "2026-01-23",
@@ -332,7 +320,7 @@
       "canceled": false
     },
     {
-      "id": "0763139748f817dcc6e8-5",
+      "id": "0763139748f817dcc6e8-4",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-01-22",
@@ -344,7 +332,7 @@
       "canceled": false
     },
     {
-      "id": "1fe92565fdd56b96b653-6",
+      "id": "1fe92565fdd56b96b653-5",
       "complexId": "n-fabdc68be00ef0c17320",
       "legalDongCode": "1271025025",
       "date": "2026-01-14",
@@ -356,7 +344,7 @@
       "canceled": false
     },
     {
-      "id": "3d6c09c7ebb8b34b0fb0-7",
+      "id": "3d6c09c7ebb8b34b0fb0-6",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-01-24",
@@ -368,7 +356,7 @@
       "canceled": false
     },
     {
-      "id": "6feff3a7e2721388a0b5-8",
+      "id": "6feff3a7e2721388a0b5-7",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-01-20",
@@ -380,7 +368,7 @@
       "canceled": false
     },
     {
-      "id": "7cf5a6e8b24f4c375011-9",
+      "id": "7cf5a6e8b24f4c375011-8",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-01-10",
@@ -392,7 +380,7 @@
       "canceled": false
     },
     {
-      "id": "9c67f2a05daf1bfb8611-10",
+      "id": "9c67f2a05daf1bfb8611-9",
       "complexId": "n-fabdc68be00ef0c17320",
       "legalDongCode": "1271025025",
       "date": "2026-01-02",
@@ -404,7 +392,7 @@
       "canceled": false
     },
     {
-      "id": "e01327841f7777b8ae5c-11",
+      "id": "e01327841f7777b8ae5c-10",
       "complexId": "n-c860bd1c06c7862a9e86",
       "legalDongCode": "1271025025",
       "date": "2026-02-21",
@@ -416,7 +404,7 @@
       "canceled": false
     },
     {
-      "id": "fd9dc44dc7e5d738ff9b-12",
+      "id": "fd9dc44dc7e5d738ff9b-11",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-02-13",
@@ -428,7 +416,7 @@
       "canceled": false
     },
     {
-      "id": "a39078da47e5b8037e79-13",
+      "id": "a39078da47e5b8037e79-12",
       "complexId": "n-c860bd1c06c7862a9e86",
       "legalDongCode": "1271025025",
       "date": "2026-02-20",
@@ -440,7 +428,7 @@
       "canceled": false
     },
     {
-      "id": "c760cf6bf1fc39111658-14",
+      "id": "c760cf6bf1fc39111658-13",
       "complexId": "n-278b318a55c8811fa46b",
       "legalDongCode": "1271025025",
       "date": "2026-02-13",
@@ -452,7 +440,7 @@
       "canceled": false
     },
     {
-      "id": "d4a27d5cd2334e55c994-15",
+      "id": "d4a27d5cd2334e55c994-14",
       "complexId": "n-f900e2698b4962f9eed7",
       "legalDongCode": "1271025023",
       "date": "2026-02-13",
@@ -464,7 +452,7 @@
       "canceled": false
     },
     {
-      "id": "36048a2af2c9c206360d-16",
+      "id": "36048a2af2c9c206360d-15",
       "complexId": "n-56c9e90da464b81484b9",
       "legalDongCode": "1271025039",
       "date": "2026-02-12",
@@ -476,7 +464,7 @@
       "canceled": false
     },
     {
-      "id": "0926c7c0ee4a3d646199-17",
+      "id": "0926c7c0ee4a3d646199-16",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-02-09",
@@ -488,7 +476,7 @@
       "canceled": false
     },
     {
-      "id": "50c490ce29e30359e168-18",
+      "id": "50c490ce29e30359e168-17",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-02-04",
@@ -500,7 +488,7 @@
       "canceled": false
     },
     {
-      "id": "9bc7a341abef5954fbe5-19",
+      "id": "9bc7a341abef5954fbe5-18",
       "complexId": "n-fabdc68be00ef0c17320",
       "legalDongCode": "1271025025",
       "date": "2026-03-31",
@@ -512,7 +500,7 @@
       "canceled": false
     },
     {
-      "id": "c139ac16116faf1120ad-20",
+      "id": "c139ac16116faf1120ad-19",
       "complexId": "n-c860bd1c06c7862a9e86",
       "legalDongCode": "1271025025",
       "date": "2026-03-28",
@@ -524,7 +512,7 @@
       "canceled": false
     },
     {
-      "id": "c07b90ee2a33c6370158-21",
+      "id": "c07b90ee2a33c6370158-20",
       "complexId": "n-cceea0f9f7057563096c",
       "legalDongCode": "1271032029",
       "date": "2026-03-11",
@@ -536,7 +524,7 @@
       "canceled": false
     },
     {
-      "id": "ba3f00aabe5bfb893be7-22",
+      "id": "ba3f00aabe5bfb893be7-21",
       "complexId": "n-7855a6a7403570878c21",
       "legalDongCode": "1271025023",
       "date": "2026-03-06",
@@ -548,7 +536,7 @@
       "canceled": false
     },
     {
-      "id": "a4e50b95d9f941dbc01f-23",
+      "id": "a4e50b95d9f941dbc01f-22",
       "complexId": "n-278b318a55c8811fa46b",
       "legalDongCode": "1271025025",
       "date": "2026-03-07",
@@ -560,7 +548,7 @@
       "canceled": false
     },
     {
-      "id": "c660fa608e6e28d5edda-24",
+      "id": "c660fa608e6e28d5edda-23",
       "complexId": "n-554a1da012cf716bab0e",
       "legalDongCode": "1271025022",
       "date": "2026-03-10",
@@ -572,7 +560,7 @@
       "canceled": false
     },
     {
-      "id": "f97298f065149e22ef6a-25",
+      "id": "f97298f065149e22ef6a-24",
       "complexId": "n-c860bd1c06c7862a9e86",
       "legalDongCode": "1271025025",
       "date": "2026-03-11",
@@ -584,7 +572,7 @@
       "canceled": false
     },
     {
-      "id": "e4ba75eee512b05ca719-26",
+      "id": "e4ba75eee512b05ca719-25",
       "complexId": "n-bb0969ecfa21d4754b76",
       "legalDongCode": "1271025023",
       "date": "2026-03-02",
@@ -596,7 +584,7 @@
       "canceled": false
     },
     {
-      "id": "203223a501b94019e3f7-27",
+      "id": "203223a501b94019e3f7-26",
       "complexId": "n-278b318a55c8811fa46b",
       "legalDongCode": "1271025025",
       "date": "2026-03-01",
@@ -608,7 +596,7 @@
       "canceled": false
     },
     {
-      "id": "02520f74213f11ca450c-28",
+      "id": "02520f74213f11ca450c-27",
       "complexId": "n-fabdc68be00ef0c17320",
       "legalDongCode": "1271025025",
       "date": "2026-04-16",
@@ -620,7 +608,7 @@
       "canceled": false
     },
     {
-      "id": "7e88d6d10dee3bf8a9e2-29",
+      "id": "7e88d6d10dee3bf8a9e2-28",
       "complexId": "n-f900e2698b4962f9eed7",
       "legalDongCode": "1271025023",
       "date": "2026-04-11",
@@ -632,7 +620,7 @@
       "canceled": false
     },
     {
-      "id": "86b9b225f54a175ccd4c-30",
+      "id": "86b9b225f54a175ccd4c-29",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-04-11",
@@ -644,7 +632,7 @@
       "canceled": false
     },
     {
-      "id": "6d7b69e600c01947c9fc-31",
+      "id": "6d7b69e600c01947c9fc-30",
       "complexId": "n-56c9e90da464b81484b9",
       "legalDongCode": "1271025039",
       "date": "2026-05-25",
@@ -656,7 +644,7 @@
       "canceled": false
     },
     {
-      "id": "6726eae779696f299323-32",
+      "id": "6726eae779696f299323-31",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-05-19",
@@ -668,7 +656,7 @@
       "canceled": false
     },
     {
-      "id": "0a5bcd539b31657d9d19-33",
+      "id": "0a5bcd539b31657d9d19-32",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-05-22",
@@ -680,7 +668,7 @@
       "canceled": false
     },
     {
-      "id": "7045d9fc46fd510ebb08-34",
+      "id": "7045d9fc46fd510ebb08-33",
       "complexId": "n-c860bd1c06c7862a9e86",
       "legalDongCode": "1271025025",
       "date": "2026-05-07",
@@ -692,7 +680,7 @@
       "canceled": false
     },
     {
-      "id": "e2cab0378ea0f7b12936-35",
+      "id": "e2cab0378ea0f7b12936-34",
       "complexId": "n-c860bd1c06c7862a9e86",
       "legalDongCode": "1271025025",
       "date": "2026-05-15",
@@ -704,7 +692,7 @@
       "canceled": false
     },
     {
-      "id": "dcaebb56fe94bdbc2093-36",
+      "id": "dcaebb56fe94bdbc2093-35",
       "complexId": "n-c860bd1c06c7862a9e86",
       "legalDongCode": "1271025025",
       "date": "2026-06-29",
@@ -716,7 +704,7 @@
       "canceled": false
     },
     {
-      "id": "05fa2c0df3bde333d701-37",
+      "id": "05fa2c0df3bde333d701-36",
       "complexId": "n-dbc6e683820f96847bc1",
       "legalDongCode": "1271025023",
       "date": "2026-06-29",
@@ -728,7 +716,7 @@
       "canceled": false
     },
     {
-      "id": "24165c07fd7ce3256f36-38",
+      "id": "24165c07fd7ce3256f36-37",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-06-30",
@@ -740,7 +728,7 @@
       "canceled": false
     },
     {
-      "id": "0c7f9c52a7d344aaf906-39",
+      "id": "0c7f9c52a7d344aaf906-38",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-06-27",
@@ -752,7 +740,7 @@
       "canceled": false
     },
     {
-      "id": "307f7a5b870b2c96f460-40",
+      "id": "307f7a5b870b2c96f460-39",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-06-22",
@@ -764,7 +752,7 @@
       "canceled": false
     },
     {
-      "id": "2a9be7880111b3edcc01-41",
+      "id": "2a9be7880111b3edcc01-40",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-06-05",
@@ -776,7 +764,7 @@
       "canceled": false
     },
     {
-      "id": "9cc3a491129541c8c46e-42",
+      "id": "9cc3a491129541c8c46e-41",
       "complexId": "n-56c9e90da464b81484b9",
       "legalDongCode": "1271025039",
       "date": "2026-06-13",
@@ -788,7 +776,7 @@
       "canceled": false
     },
     {
-      "id": "40fb277185676cd6ddef-43",
+      "id": "40fb277185676cd6ddef-42",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-06-09",
@@ -800,7 +788,7 @@
       "canceled": false
     },
     {
-      "id": "0a2098453e75c18bc68a-44",
+      "id": "0a2098453e75c18bc68a-43",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-06-03",
@@ -812,7 +800,7 @@
       "canceled": false
     },
     {
-      "id": "cf7d6bcd071beaf29067-45",
+      "id": "cf7d6bcd071beaf29067-44",
       "complexId": "n-fabdc68be00ef0c17320",
       "legalDongCode": "1271025025",
       "date": "2026-07-04",
@@ -824,7 +812,7 @@
       "canceled": false
     },
     {
-      "id": "d24381f67d35ad715271-46",
+      "id": "d24381f67d35ad715271-45",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-07-14",
@@ -836,7 +824,7 @@
       "canceled": false
     },
     {
-      "id": "6adb6fa6cdd254bfa33d-47",
+      "id": "6adb6fa6cdd254bfa33d-46",
       "complexId": "n-c860bd1c06c7862a9e86",
       "legalDongCode": "1271025025",
       "date": "2026-07-16",
@@ -848,7 +836,7 @@
       "canceled": false
     },
     {
-      "id": "5209225ff272cb45326c-48",
+      "id": "5209225ff272cb45326c-47",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-07-13",
@@ -860,7 +848,7 @@
       "canceled": false
     },
     {
-      "id": "3df49584452dc3bb68e2-49",
+      "id": "3df49584452dc3bb68e2-48",
       "complexId": "n-56c9e90da464b81484b9",
       "legalDongCode": "1271025039",
       "date": "2026-07-06",
@@ -872,7 +860,7 @@
       "canceled": false
     },
     {
-      "id": "290a8d0ac4c6d589cc8c-50",
+      "id": "290a8d0ac4c6d589cc8c-49",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-07-02",
@@ -884,7 +872,7 @@
       "canceled": false
     },
     {
-      "id": "17f14dcc533a210026fd-51",
+      "id": "17f14dcc533a210026fd-50",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-07-07",
@@ -896,7 +884,7 @@
       "canceled": false
     },
     {
-      "id": "6e3878b536e2d44d9936-52",
+      "id": "6e3878b536e2d44d9936-51",
       "complexId": "n-fabdc68be00ef0c17320",
       "legalDongCode": "1271025025",
       "date": "2026-07-03",
@@ -908,7 +896,7 @@
       "canceled": false
     },
     {
-      "id": "44873879a318ffd020a5-53",
+      "id": "44873879a318ffd020a5-52",
       "complexId": "n-56c9e90da464b81484b9",
       "legalDongCode": "1271025039",
       "date": "2026-08-30",
@@ -920,7 +908,7 @@
       "canceled": false
     },
     {
-      "id": "7ee6d84d887c5fbdf0fb-54",
+      "id": "7ee6d84d887c5fbdf0fb-53",
       "complexId": "n-c860bd1c06c7862a9e86",
       "legalDongCode": "1271025025",
       "date": "2026-08-28",
@@ -932,7 +920,7 @@
       "canceled": false
     },
     {
-      "id": "548ab9643dca568820ac-55",
+      "id": "548ab9643dca568820ac-54",
       "complexId": "n-fabdc68be00ef0c17320",
       "legalDongCode": "1271025025",
       "date": "2026-08-21",
@@ -944,7 +932,7 @@
       "canceled": false
     },
     {
-      "id": "fd9c8d974390babbe0e4-56",
+      "id": "fd9c8d974390babbe0e4-55",
       "complexId": "n-56c9e90da464b81484b9",
       "legalDongCode": "1271025039",
       "date": "2026-08-20",
@@ -956,7 +944,7 @@
       "canceled": false
     },
     {
-      "id": "c8ab0d5fedde6345902d-57",
+      "id": "c8ab0d5fedde6345902d-56",
       "complexId": "n-278b318a55c8811fa46b",
       "legalDongCode": "1271025025",
       "date": "2026-08-16",
@@ -968,7 +956,7 @@
       "canceled": false
     },
     {
-      "id": "64e77112539744c841d9-58",
+      "id": "64e77112539744c841d9-57",
       "complexId": "n-fabdc68be00ef0c17320",
       "legalDongCode": "1271025025",
       "date": "2026-08-10",
@@ -980,7 +968,7 @@
       "canceled": false
     },
     {
-      "id": "2b382968d9c05f1ab6fd-59",
+      "id": "2b382968d9c05f1ab6fd-58",
       "complexId": "n-56c9e90da464b81484b9",
       "legalDongCode": "1271025039",
       "date": "2026-08-01",
@@ -992,7 +980,7 @@
       "canceled": false
     },
     {
-      "id": "01fcc6a0906540161cdd-60",
+      "id": "01fcc6a0906540161cdd-59",
       "complexId": "n-fabdc68be00ef0c17320",
       "legalDongCode": "1271025025",
       "date": "2026-09-28",
@@ -1004,7 +992,7 @@
       "canceled": false
     },
     {
-      "id": "eab7218fd7d5f426addf-61",
+      "id": "eab7218fd7d5f426addf-60",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-09-22",
@@ -1016,7 +1004,7 @@
       "canceled": false
     },
     {
-      "id": "fb2bd63cb19c40347e43-62",
+      "id": "fb2bd63cb19c40347e43-61",
       "complexId": "n-bb0969ecfa21d4754b76",
       "legalDongCode": "1271025023",
       "date": "2026-09-14",
@@ -1028,7 +1016,7 @@
       "canceled": false
     },
     {
-      "id": "0e6f40be19ac596996bb-63",
+      "id": "0e6f40be19ac596996bb-62",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-09-15",
@@ -1040,7 +1028,7 @@
       "canceled": false
     },
     {
-      "id": "7ecc47df765dc3b5bc24-64",
+      "id": "7ecc47df765dc3b5bc24-63",
       "complexId": "n-56c9e90da464b81484b9",
       "legalDongCode": "1271025039",
       "date": "2026-09-11",
@@ -1052,7 +1040,7 @@
       "canceled": false
     },
     {
-      "id": "8c78eaf5859138268dbd-65",
+      "id": "8c78eaf5859138268dbd-64",
       "complexId": "n-56c9e90da464b81484b9",
       "legalDongCode": "1271025039",
       "date": "2026-09-11",
@@ -1064,7 +1052,7 @@
       "canceled": false
     },
     {
-      "id": "536e4f9c132b8c86c59c-66",
+      "id": "536e4f9c132b8c86c59c-65",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-10-19",
@@ -1076,7 +1064,7 @@
       "canceled": false
     },
     {
-      "id": "840b415eeeddc4728f2a-67",
+      "id": "840b415eeeddc4728f2a-66",
       "complexId": "n-c860bd1c06c7862a9e86",
       "legalDongCode": "1271025025",
       "date": "2026-10-19",
@@ -1088,7 +1076,7 @@
       "canceled": false
     },
     {
-      "id": "2a80d7d337d58c84f6f6-68",
+      "id": "2a80d7d337d58c84f6f6-67",
       "complexId": "n-fabdc68be00ef0c17320",
       "legalDongCode": "1271025025",
       "date": "2026-10-26",
@@ -1100,7 +1088,7 @@
       "canceled": false
     },
     {
-      "id": "65877d296a814490ab74-69",
+      "id": "65877d296a814490ab74-68",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-10-25",
@@ -1112,7 +1100,7 @@
       "canceled": false
     },
     {
-      "id": "8164eb1055e6d649b1c3-70",
+      "id": "8164eb1055e6d649b1c3-69",
       "complexId": "n-fabdc68be00ef0c17320",
       "legalDongCode": "1271025025",
       "date": "2026-10-05",
@@ -1124,7 +1112,7 @@
       "canceled": false
     },
     {
-      "id": "c2d76d8de6f0dba66cef-71",
+      "id": "c2d76d8de6f0dba66cef-70",
       "complexId": "n-56c9e90da464b81484b9",
       "legalDongCode": "1271025039",
       "date": "2026-10-02",
@@ -1136,7 +1124,7 @@
       "canceled": false
     },
     {
-      "id": "cadcf9aee819c5c6778e-72",
+      "id": "cadcf9aee819c5c6778e-71",
       "complexId": "n-c860bd1c06c7862a9e86",
       "legalDongCode": "1271025025",
       "date": "2026-11-30",
@@ -1148,7 +1136,7 @@
       "canceled": false
     },
     {
-      "id": "b12d4a0e17b6111acdaa-73",
+      "id": "b12d4a0e17b6111acdaa-72",
       "complexId": "n-278b318a55c8811fa46b",
       "legalDongCode": "1271025025",
       "date": "2026-11-29",
@@ -1160,7 +1148,7 @@
       "canceled": false
     },
     {
-      "id": "7d444df9ac46dd79ad93-74",
+      "id": "7d444df9ac46dd79ad93-73",
       "complexId": "n-fabdc68be00ef0c17320",
       "legalDongCode": "1271025025",
       "date": "2026-11-27",
@@ -1172,7 +1160,7 @@
       "canceled": false
     },
     {
-      "id": "48b6b0941f8dfd7d7223-75",
+      "id": "48b6b0941f8dfd7d7223-74",
       "complexId": "n-278b318a55c8811fa46b",
       "legalDongCode": "1271025025",
       "date": "2026-11-26",
@@ -1184,7 +1172,7 @@
       "canceled": false
     },
     {
-      "id": "2f77f21406aa7aa801fe-76",
+      "id": "2f77f21406aa7aa801fe-75",
       "complexId": "n-fabdc68be00ef0c17320",
       "legalDongCode": "1271025025",
       "date": "2026-11-21",
@@ -1196,7 +1184,7 @@
       "canceled": false
     },
     {
-      "id": "b3b65a432d4d8100ace5-77",
+      "id": "b3b65a432d4d8100ace5-76",
       "complexId": "n-c70816ee7a127a5c890a",
       "legalDongCode": "1271025039",
       "date": "2026-11-13",
@@ -1208,7 +1196,7 @@
       "canceled": false
     },
     {
-      "id": "391ac359a0ace6a3dfc3-78",
+      "id": "391ac359a0ace6a3dfc3-77",
       "complexId": "n-56c9e90da464b81484b9",
       "legalDongCode": "1271025039",
       "date": "2026-11-12",
@@ -1220,7 +1208,7 @@
       "canceled": false
     },
     {
-      "id": "8b09c409d2005aa133f6-79",
+      "id": "8b09c409d2005aa133f6-78",
       "complexId": "n-c860bd1c06c7862a9e86",
       "legalDongCode": "1271025025",
       "date": "2026-12-09",
