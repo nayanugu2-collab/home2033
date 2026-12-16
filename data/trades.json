@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "mode": "official",
-  "updatedAt": "2026-12-16T01:05:43.204960+09:00",
+  "updatedAt": "2026-12-16T18:55:28.863248+09:00",
   "asOf": "2026-12-16",
   "windowStart": "2025-12-17",
   "months": [
@@ -23,12 +23,32 @@
   "sourceUrl": "https://www.data.go.kr/data/15126468/openapi.do",
   "registryCheckedAt": "2026-11-01",
   "statistics": {
-    "received": 25492,
-    "canceled": 744,
-    "unmatched": 21467,
+    "received": 25536,
+    "canceled": 747,
+    "unmatched": 21504,
     "outsideWindow": 64
   },
   "trades": [
+    {
+      "id": "74f0e65d67f7ab3fbb9e-2921",
+      "complexId": "seohyeon-hanyang",
+      "name": "시범한양",
+      "legalDongCode": "4113510500",
+      "districtCode": "41135",
+      "legalDong": "서현동",
+      "jibun": "91",
+      "roadName": "중앙공원로",
+      "area": 59.13,
+      "areaClass": "59",
+      "priceManwon": 178000,
+      "date": "2026-12-14",
+      "floor": "9",
+      "buildYear": 1991,
+      "aptDong": "",
+      "aptSeq": "41135-103",
+      "dealingType": "중개거래",
+      "canceled": false
+    },
     {
       "id": "d2d78a2661c9d693b4aa-1936",
       "complexId": "gracium",
@@ -50,7 +70,27 @@
       "canceled": false
     },
     {
-      "id": "c14ed93942af8907bb6e-2922",
+      "id": "7adb8d69727ec5c5c896-2922",
+      "complexId": "pangyowon7",
+      "name": "판교원마을7단지(모아미래도)",
+      "legalDongCode": "4113510800",
+      "districtCode": "41135",
+      "legalDong": "판교동",
+      "jibun": "637",
+      "roadName": "판교원로",
+      "area": 56.555,
+      "areaClass": null,
+      "priceManwon": 161000,
+      "date": "2026-12-08",
+      "floor": "13",
+      "buildYear": 2009,
+      "aptDong": "",
+      "aptSeq": "41135-439",
+      "dealingType": "중개거래",
+      "canceled": false
+    },
+    {
+      "id": "c14ed93942af8907bb6e-2924",
       "complexId": "hansol-cheonggu",
       "name": "한솔마을(1단지)(청구)",
       "legalDongCode": "4113510300",
@@ -66,6 +106,26 @@
       "buildYear": 1994,
       "aptDong": "",
       "aptSeq": "41135-68",
+      "dealingType": "중개거래",
+      "canceled": false
+    },
+    {
+      "id": "b4fb5e25a36f3b8adc23-2925",
+      "complexId": "hansol-lg",
+      "name": "한솔마을(2단지)(LG)",
+      "legalDongCode": "4113510300",
+      "districtCode": "41135",
+      "legalDong": "정자동",
+      "jibun": "111",
+      "roadName": "정자로",
+      "area": 101.85,
+      "areaClass": null,
+      "priceManwon": 202500,
+      "date": "2026-12-05",
+      "floor": "2",
+      "buildYear": 1995,
+      "aptDong": "",
+      "aptSeq": "41135-66",
       "dealingType": "중개거래",
       "canceled": false
     },
@@ -110,7 +170,7 @@
       "canceled": false
     },
     {
-      "id": "a5779193e63e5b589d35-2921",
+      "id": "a5779193e63e5b589d35-2923",
       "complexId": "baekhyeon6",
       "name": "백현마을6단지(주공)",
       "legalDongCode": "4113511000",
@@ -190,7 +250,7 @@
       "canceled": false
     },
     {
-      "id": "b2d206bcf615e4d5d58f-3216",
+      "id": "b2d206bcf615e4d5d58f-3220",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -210,7 +270,7 @@
       "canceled": false
     },
     {
-      "id": "ad8e1acc364e869b7015-2923",
+      "id": "ad8e1acc364e869b7015-2926",
       "complexId": "seohyeon-samsung-hanshin",
       "name": "시범삼성",
       "legalDongCode": "4113510500",
@@ -246,6 +306,26 @@
       "buildYear": 2016,
       "aptDong": "",
       "aptSeq": "11200-3114",
+      "dealingType": "중개거래",
+      "canceled": false
+    },
+    {
+      "id": "440537e0e8a44df732ed-2927",
+      "complexId": "baekhyeon5",
+      "name": "백현마을5단지(주공)",
+      "legalDongCode": "4113511000",
+      "districtCode": "41135",
+      "legalDong": "백현동",
+      "jibun": "554",
+      "roadName": "판교역로",
+      "area": 74.76,
+      "areaClass": "74",
+      "priceManwon": 250000,
+      "date": "2026-12-01",
+      "floor": "4",
+      "buildYear": 2009,
+      "aptDong": "",
+      "aptSeq": "41135-469",
       "dealingType": "중개거래",
       "canceled": false
     },
@@ -330,7 +410,7 @@
       "canceled": false
     },
     {
-      "id": "f2314b76ed3bd0c58f20-3146",
+      "id": "f2314b76ed3bd0c58f20-3150",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -590,7 +670,7 @@
       "canceled": false
     },
     {
-      "id": "52a7e56199466b9a0dee-3214",
+      "id": "52a7e56199466b9a0dee-3218",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -670,7 +750,7 @@
       "canceled": false
     },
     {
-      "id": "a8dee193265e8b968f0f-3145",
+      "id": "a8dee193265e8b968f0f-3149",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -1930,7 +2010,7 @@
       "canceled": false
     },
     {
-      "id": "986ae0b2f9093075a0da-3154",
+      "id": "986ae0b2f9093075a0da-3158",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -1970,7 +2050,7 @@
       "canceled": false
     },
     {
-      "id": "4eabbd3a7022d4ae271b-3149",
+      "id": "4eabbd3a7022d4ae271b-3153",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -2430,7 +2510,7 @@
       "canceled": false
     },
     {
-      "id": "e981afece0f521199d3c-3156",
+      "id": "e981afece0f521199d3c-3160",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -2510,7 +2590,7 @@
       "canceled": false
     },
     {
-      "id": "c34ff2f1a69f06232ee9-3151",
+      "id": "c34ff2f1a69f06232ee9-3155",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -2570,7 +2650,7 @@
       "canceled": false
     },
     {
-      "id": "b4c190be1babd4ff9a90-3150",
+      "id": "b4c190be1babd4ff9a90-3154",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -2610,7 +2690,7 @@
       "canceled": false
     },
     {
-      "id": "9d5d5a60d8c8d3569aa1-3152",
+      "id": "9d5d5a60d8c8d3569aa1-3156",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -2690,7 +2770,7 @@
       "canceled": false
     },
     {
-      "id": "6a8594a21a023288e9a3-3148",
+      "id": "6a8594a21a023288e9a3-3152",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -3350,7 +3430,7 @@
       "canceled": false
     },
     {
-      "id": "aa5d8e2ad6227fc4b56d-3160",
+      "id": "aa5d8e2ad6227fc4b56d-3164",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -3390,7 +3470,7 @@
       "canceled": false
     },
     {
-      "id": "78e75a5e31e861abc1e2-3159",
+      "id": "78e75a5e31e861abc1e2-3163",
       "complexId": "ravieno",
       "name": "과천푸르지오라비엔오",
       "legalDongCode": "4129010300",
@@ -3410,7 +3490,7 @@
       "canceled": false
     },
     {
-      "id": "7325c636ae7b1cabcf30-3147",
+      "id": "7325c636ae7b1cabcf30-3151",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -3510,7 +3590,7 @@
       "canceled": false
     },
     {
-      "id": "2e93a608de80b09da2e4-3158",
+      "id": "2e93a608de80b09da2e4-3162",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -4170,7 +4250,7 @@
       "canceled": false
     },
     {
-      "id": "d38271b5e1c637434bb9-3155",
+      "id": "d38271b5e1c637434bb9-3159",
       "complexId": "eco-palace",
       "name": "래미안에코팰리스",
       "legalDongCode": "4129010700",
@@ -4190,7 +4270,7 @@
       "canceled": false
     },
     {
-      "id": "cf131866b988255c6e57-3157",
+      "id": "cf131866b988255c6e57-3161",
       "complexId": "eco-palace",
       "name": "래미안에코팰리스",
       "legalDongCode": "4129010700",
@@ -4610,7 +4690,7 @@
       "canceled": false
     },
     {
-      "id": "bbb11800dd5aa892eb77-3153",
+      "id": "bbb11800dd5aa892eb77-3157",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -4630,7 +4710,7 @@
       "canceled": false
     },
     {
-      "id": "b3ceee26b0115a391063-3215",
+      "id": "b3ceee26b0115a391063-3219",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -4670,7 +4750,7 @@
       "canceled": false
     },
     {
-      "id": "f9746fde8405a5c456d3-3126",
+      "id": "f9746fde8405a5c456d3-3130",
       "complexId": "ravieno",
       "name": "과천푸르지오라비엔오",
       "legalDongCode": "4129010300",
@@ -4690,7 +4770,7 @@
       "canceled": false
     },
     {
-      "id": "e5df6c920fb1179d13d5-3129",
+      "id": "e5df6c920fb1179d13d5-3133",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -4750,7 +4830,7 @@
       "canceled": false
     },
     {
-      "id": "ae968d0e01e01de498d2-3127",
+      "id": "ae968d0e01e01de498d2-3131",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -4910,7 +4990,7 @@
       "canceled": false
     },
     {
-      "id": "29fbd454d1ae404e3e3a-3124",
+      "id": "29fbd454d1ae404e3e3a-3128",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -5190,7 +5270,7 @@
       "canceled": false
     },
     {
-      "id": "9d1f4e22aca9c7c6d29d-3125",
+      "id": "9d1f4e22aca9c7c6d29d-3129",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -6110,7 +6190,7 @@
       "canceled": false
     },
     {
-      "id": "9f04eb47a78f442f2b97-3130",
+      "id": "9f04eb47a78f442f2b97-3134",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -6210,7 +6290,7 @@
       "canceled": false
     },
     {
-      "id": "f9800685129f4697890b-3131",
+      "id": "f9800685129f4697890b-3135",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -6510,7 +6590,7 @@
       "canceled": false
     },
     {
-      "id": "23b88b6ccd5d1cb47ff0-3132",
+      "id": "23b88b6ccd5d1cb47ff0-3136",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -6970,7 +7050,7 @@
       "canceled": false
     },
     {
-      "id": "c7b278d5490957022ebb-3134",
+      "id": "c7b278d5490957022ebb-3138",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -7150,7 +7230,7 @@
       "canceled": false
     },
     {
-      "id": "1d8642815a9788b77d66-3128",
+      "id": "1d8642815a9788b77d66-3132",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -7170,7 +7250,7 @@
       "canceled": false
     },
     {
-      "id": "fef640f6e2aa3098f70d-3135",
+      "id": "fef640f6e2aa3098f70d-3139",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -7230,7 +7310,7 @@
       "canceled": false
     },
     {
-      "id": "cfbb4f3d8e9352b806b4-3133",
+      "id": "cfbb4f3d8e9352b806b4-3137",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -7590,7 +7670,7 @@
       "canceled": false
     },
     {
-      "id": "e821534e447ed2f01ddf-3136",
+      "id": "e821534e447ed2f01ddf-3140",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -7750,7 +7830,7 @@
       "canceled": false
     },
     {
-      "id": "df0686cef7c540d25549-3137",
+      "id": "df0686cef7c540d25549-3141",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -8050,7 +8130,7 @@
       "canceled": false
     },
     {
-      "id": "06d709de2faae3d645f1-3139",
+      "id": "06d709de2faae3d645f1-3143",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -8110,7 +8190,7 @@
       "canceled": false
     },
     {
-      "id": "b7c786ad3cf79fe01003-3212",
+      "id": "b7c786ad3cf79fe01003-3216",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -8330,7 +8410,7 @@
       "canceled": false
     },
     {
-      "id": "29fdf78d17f24dafa734-3140",
+      "id": "29fdf78d17f24dafa734-3144",
       "complexId": "ravieno",
       "name": "과천푸르지오라비엔오",
       "legalDongCode": "4129010300",
@@ -8410,7 +8490,7 @@
       "canceled": false
     },
     {
-      "id": "2b77919065cc2a2c715d-3141",
+      "id": "2b77919065cc2a2c715d-3145",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -8670,7 +8750,7 @@
       "canceled": false
     },
     {
-      "id": "60691ddd304f7ef289e5-3143",
+      "id": "60691ddd304f7ef289e5-3147",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -8690,7 +8770,7 @@
       "canceled": false
     },
     {
-      "id": "572ab4127cf9bc1dcf5e-3142",
+      "id": "572ab4127cf9bc1dcf5e-3146",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -8730,7 +8810,7 @@
       "canceled": false
     },
     {
-      "id": "16249fae052a0cb8b7d0-3144",
+      "id": "16249fae052a0cb8b7d0-3148",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -8790,7 +8870,7 @@
       "canceled": false
     },
     {
-      "id": "61c1bc9d4d506afe9afb-3213",
+      "id": "61c1bc9d4d506afe9afb-3217",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -8890,7 +8970,7 @@
       "canceled": false
     },
     {
-      "id": "06fd408b6a466b10f858-3138",
+      "id": "06fd408b6a466b10f858-3142",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -9490,7 +9570,7 @@
       "canceled": false
     },
     {
-      "id": "b76491ad171bc19de959-3112",
+      "id": "b76491ad171bc19de959-3116",
       "complexId": "ravieno",
       "name": "과천푸르지오라비엔오",
       "legalDongCode": "4129010300",
@@ -9790,7 +9870,7 @@
       "canceled": false
     },
     {
-      "id": "3b0b78ce27e0c0263533-3210",
+      "id": "3b0b78ce27e0c0263533-3214",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -9930,7 +10010,7 @@
       "canceled": false
     },
     {
-      "id": "920826f45c34eeeae936-3115",
+      "id": "920826f45c34eeeae936-3119",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -10010,7 +10090,7 @@
       "canceled": false
     },
     {
-      "id": "18b9a976657a504ad741-3114",
+      "id": "18b9a976657a504ad741-3118",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -10030,7 +10110,7 @@
       "canceled": false
     },
     {
-      "id": "2d123091d75b70230f0c-3116",
+      "id": "2d123091d75b70230f0c-3120",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -10290,7 +10370,7 @@
       "canceled": false
     },
     {
-      "id": "e083f082f9bd3157dbc1-3117",
+      "id": "e083f082f9bd3157dbc1-3121",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -10590,7 +10670,7 @@
       "canceled": false
     },
     {
-      "id": "07963163d1f7d5b7d4ae-3119",
+      "id": "07963163d1f7d5b7d4ae-3123",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -10990,7 +11070,7 @@
       "canceled": false
     },
     {
-      "id": "e6b0c2f7b8ecf18c340d-3120",
+      "id": "e6b0c2f7b8ecf18c340d-3124",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -11010,7 +11090,7 @@
       "canceled": false
     },
     {
-      "id": "dd170b2578da581bfb3d-3113",
+      "id": "dd170b2578da581bfb3d-3117",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -11250,7 +11330,7 @@
       "canceled": false
     },
     {
-      "id": "b69a03c1eb347d621c5b-3122",
+      "id": "b69a03c1eb347d621c5b-3126",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -11310,7 +11390,7 @@
       "canceled": false
     },
     {
-      "id": "6ce870bc39385c378a06-3211",
+      "id": "6ce870bc39385c378a06-3215",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -11510,7 +11590,7 @@
       "canceled": false
     },
     {
-      "id": "f2bfd58e70a5ba412dbf-3123",
+      "id": "f2bfd58e70a5ba412dbf-3127",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -11530,7 +11610,7 @@
       "canceled": false
     },
     {
-      "id": "e46a017d3f55ef9052c7-3121",
+      "id": "e46a017d3f55ef9052c7-3125",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -11790,7 +11870,7 @@
       "canceled": false
     },
     {
-      "id": "0e0cca5c5665f248451c-3118",
+      "id": "0e0cca5c5665f248451c-3122",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -11870,7 +11950,7 @@
       "canceled": false
     },
     {
-      "id": "e803940c392754c5b727-3101",
+      "id": "e803940c392754c5b727-3105",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -11990,7 +12070,7 @@
       "canceled": false
     },
     {
-      "id": "f25e4566b7acf685598f-3205",
+      "id": "f25e4566b7acf685598f-3209",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -12070,7 +12150,7 @@
       "canceled": false
     },
     {
-      "id": "b370b129d853a5cea02a-3102",
+      "id": "b370b129d853a5cea02a-3106",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -12090,7 +12170,7 @@
       "canceled": false
     },
     {
-      "id": "75c74e8984fed7922647-3100",
+      "id": "75c74e8984fed7922647-3104",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -12230,7 +12310,7 @@
       "canceled": false
     },
     {
-      "id": "9ab99741399dbf969915-3099",
+      "id": "9ab99741399dbf969915-3103",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -12310,7 +12390,7 @@
       "canceled": false
     },
     {
-      "id": "31f4fb7df276df8e4836-3103",
+      "id": "31f4fb7df276df8e4836-3107",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -12490,7 +12570,7 @@
       "canceled": false
     },
     {
-      "id": "164ffbe98bb6ea802caf-3098",
+      "id": "164ffbe98bb6ea802caf-3102",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -12590,7 +12670,7 @@
       "canceled": false
     },
     {
-      "id": "9c70daffd9045054e244-3104",
+      "id": "9c70daffd9045054e244-3108",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -12650,7 +12730,7 @@
       "canceled": false
     },
     {
-      "id": "c17a3175e6ff2ff8b180-3097",
+      "id": "c17a3175e6ff2ff8b180-3101",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -12910,7 +12990,7 @@
       "canceled": false
     },
     {
-      "id": "eecde25512331a47c6d6-3105",
+      "id": "eecde25512331a47c6d6-3109",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -13030,7 +13110,7 @@
       "canceled": false
     },
     {
-      "id": "a5e7c3e5202a14063bc4-3106",
+      "id": "a5e7c3e5202a14063bc4-3110",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -13150,7 +13230,7 @@
       "canceled": false
     },
     {
-      "id": "2e929e292a71f1ece2d6-3208",
+      "id": "2e929e292a71f1ece2d6-3212",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -13210,7 +13290,7 @@
       "canceled": false
     },
     {
-      "id": "6a2bbfd490872d931853-3206",
+      "id": "6a2bbfd490872d931853-3210",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -13890,7 +13970,7 @@
       "canceled": false
     },
     {
-      "id": "9c075e19ac95f64587fd-3107",
+      "id": "9c075e19ac95f64587fd-3111",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -13910,7 +13990,7 @@
       "canceled": false
     },
     {
-      "id": "8c5c81722ae473265e16-3110",
+      "id": "8c5c81722ae473265e16-3114",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -13930,7 +14010,7 @@
       "canceled": false
     },
     {
-      "id": "84bea19a624fbb553784-3209",
+      "id": "84bea19a624fbb553784-3213",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -14190,7 +14270,7 @@
       "canceled": false
     },
     {
-      "id": "4d46195561603fa67a93-3207",
+      "id": "4d46195561603fa67a93-3211",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -14430,7 +14510,7 @@
       "canceled": false
     },
     {
-      "id": "9105395f32280fd12442-3109",
+      "id": "9105395f32280fd12442-3113",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -14490,7 +14570,7 @@
       "canceled": false
     },
     {
-      "id": "540928a63d76e9e39c96-3108",
+      "id": "540928a63d76e9e39c96-3112",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -14570,7 +14650,7 @@
       "canceled": false
     },
     {
-      "id": "e40b55325c9d18540bbe-3111",
+      "id": "e40b55325c9d18540bbe-3115",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -14990,7 +15070,7 @@
       "canceled": false
     },
     {
-      "id": "87af14c17fac637ae844-3196",
+      "id": "87af14c17fac637ae844-3200",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -15050,7 +15130,7 @@
       "canceled": false
     },
     {
-      "id": "3147cbd5923e9b000f01-3195",
+      "id": "3147cbd5923e9b000f01-3199",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -15170,7 +15250,7 @@
       "canceled": false
     },
     {
-      "id": "7c17a8c819775fe88447-3080",
+      "id": "7c17a8c819775fe88447-3084",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -15630,7 +15710,7 @@
       "canceled": false
     },
     {
-      "id": "3ef4b4d2952996e852f5-3081",
+      "id": "3ef4b4d2952996e852f5-3085",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -15910,7 +15990,7 @@
       "canceled": false
     },
     {
-      "id": "d0ed9c3c6f9eff58562e-3082",
+      "id": "d0ed9c3c6f9eff58562e-3086",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -16570,7 +16650,7 @@
       "canceled": false
     },
     {
-      "id": "acc583bba8283df1e5f5-3083",
+      "id": "acc583bba8283df1e5f5-3087",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -16710,7 +16790,7 @@
       "canceled": false
     },
     {
-      "id": "847e849909166d97d96a-3198",
+      "id": "847e849909166d97d96a-3202",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -16770,7 +16850,7 @@
       "canceled": false
     },
     {
-      "id": "cb3d83ebc6884e92dc4c-3084",
+      "id": "cb3d83ebc6884e92dc4c-3088",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -16810,7 +16890,7 @@
       "canceled": false
     },
     {
-      "id": "6535cb95f02054f1e931-3197",
+      "id": "6535cb95f02054f1e931-3201",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -16990,7 +17070,7 @@
       "canceled": false
     },
     {
-      "id": "633fc684f91c70989565-3200",
+      "id": "633fc684f91c70989565-3204",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -17070,7 +17150,7 @@
       "canceled": false
     },
     {
-      "id": "43d143327fd4fc332db2-3085",
+      "id": "43d143327fd4fc332db2-3089",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -17210,7 +17290,7 @@
       "canceled": false
     },
     {
-      "id": "06036f77818c4869355c-3199",
+      "id": "06036f77818c4869355c-3203",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -17290,7 +17370,7 @@
       "canceled": false
     },
     {
-      "id": "b46b4b47efe3b8939ef0-3079",
+      "id": "b46b4b47efe3b8939ef0-3083",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -17490,7 +17570,7 @@
       "canceled": false
     },
     {
-      "id": "2a16526b628f499830dd-3087",
+      "id": "2a16526b628f499830dd-3091",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -17550,7 +17630,7 @@
       "canceled": false
     },
     {
-      "id": "ecb129497132b925c18e-3201",
+      "id": "ecb129497132b925c18e-3205",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -18050,7 +18130,7 @@
       "canceled": false
     },
     {
-      "id": "bbd6367c3e36ce2cc8e9-3202",
+      "id": "bbd6367c3e36ce2cc8e9-3206",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -18090,7 +18170,7 @@
       "canceled": false
     },
     {
-      "id": "f57db66cb5f11e1596d2-3088",
+      "id": "f57db66cb5f11e1596d2-3092",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -18130,7 +18210,7 @@
       "canceled": false
     },
     {
-      "id": "e3809d9bfeabc125efe1-3090",
+      "id": "e3809d9bfeabc125efe1-3094",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -18230,7 +18310,7 @@
       "canceled": false
     },
     {
-      "id": "a772c83a1358f0dff37f-3091",
+      "id": "a772c83a1358f0dff37f-3095",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -18510,7 +18590,7 @@
       "canceled": false
     },
     {
-      "id": "be00bf96c4e66800f990-3089",
+      "id": "be00bf96c4e66800f990-3093",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -18650,7 +18730,7 @@
       "canceled": false
     },
     {
-      "id": "200a98ed92ef000f7c21-3203",
+      "id": "200a98ed92ef000f7c21-3207",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -18790,7 +18870,7 @@
       "canceled": false
     },
     {
-      "id": "b45dbcf4266028bf539b-3204",
+      "id": "b45dbcf4266028bf539b-3208",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -19090,7 +19170,7 @@
       "canceled": false
     },
     {
-      "id": "3c46f8cb3b7fc41b5539-3092",
+      "id": "3c46f8cb3b7fc41b5539-3096",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -19310,7 +19390,7 @@
       "canceled": false
     },
     {
-      "id": "e46c6083460606ed0049-3093",
+      "id": "e46c6083460606ed0049-3097",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -19750,7 +19830,7 @@
       "canceled": false
     },
     {
-      "id": "8129ce5b08ffd226dbaf-3094",
+      "id": "8129ce5b08ffd226dbaf-3098",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -19890,7 +19970,7 @@
       "canceled": false
     },
     {
-      "id": "163367f043afa3dbde84-3086",
+      "id": "163367f043afa3dbde84-3090",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -20490,7 +20570,7 @@
       "canceled": false
     },
     {
-      "id": "9507dceb30db19d186c2-3095",
+      "id": "9507dceb30db19d186c2-3099",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -20510,7 +20590,7 @@
       "canceled": false
     },
     {
-      "id": "72dbe73c25209c17ede7-3096",
+      "id": "72dbe73c25209c17ede7-3100",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -20730,7 +20810,7 @@
       "canceled": false
     },
     {
-      "id": "0ae05f4439c7df2d74a5-3064",
+      "id": "0ae05f4439c7df2d74a5-3068",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -20770,7 +20850,7 @@
       "canceled": false
     },
     {
-      "id": "ddaad64433016ab83288-3062",
+      "id": "ddaad64433016ab83288-3066",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -20990,7 +21070,7 @@
       "canceled": false
     },
     {
-      "id": "e53a81164fa15f6791df-3068",
+      "id": "e53a81164fa15f6791df-3072",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -21130,7 +21210,7 @@
       "canceled": false
     },
     {
-      "id": "53dcd81149fef1cd7033-3190",
+      "id": "53dcd81149fef1cd7033-3194",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -21210,7 +21290,7 @@
       "canceled": false
     },
     {
-      "id": "242405cd9d666a38e4fb-3065",
+      "id": "242405cd9d666a38e4fb-3069",
       "complexId": "eco-palace",
       "name": "래미안에코팰리스",
       "legalDongCode": "4129010700",
@@ -21230,7 +21310,7 @@
       "canceled": false
     },
     {
-      "id": "11f95078582faf299f4b-3063",
+      "id": "11f95078582faf299f4b-3067",
       "complexId": "ravieno",
       "name": "과천푸르지오라비엔오",
       "legalDongCode": "4129010300",
@@ -21630,7 +21710,7 @@
       "canceled": false
     },
     {
-      "id": "ce992b3bf1ad063b3d7b-3061",
+      "id": "ce992b3bf1ad063b3d7b-3065",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -21790,7 +21870,7 @@
       "canceled": false
     },
     {
-      "id": "3072181ed96ce04fdcf8-3060",
+      "id": "3072181ed96ce04fdcf8-3064",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -21990,7 +22070,7 @@
       "canceled": false
     },
     {
-      "id": "fcf682eab488e65b3bf4-3191",
+      "id": "fcf682eab488e65b3bf4-3195",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -22230,7 +22310,7 @@
       "canceled": false
     },
     {
-      "id": "5427dfa26d3a8431168a-3072",
+      "id": "5427dfa26d3a8431168a-3076",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -23030,7 +23110,7 @@
       "canceled": false
     },
     {
-      "id": "3e3c20f42fcc794a3e1f-3074",
+      "id": "3e3c20f42fcc794a3e1f-3078",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -23070,7 +23150,7 @@
       "canceled": false
     },
     {
-      "id": "33051c1594383835f9e8-3066",
+      "id": "33051c1594383835f9e8-3070",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -23170,7 +23250,7 @@
       "canceled": false
     },
     {
-      "id": "d98e43222d045d50a4b6-3077",
+      "id": "d98e43222d045d50a4b6-3081",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -23410,7 +23490,7 @@
       "canceled": false
     },
     {
-      "id": "23e2662a792ba5323617-3192",
+      "id": "23e2662a792ba5323617-3196",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -23470,7 +23550,7 @@
       "canceled": false
     },
     {
-      "id": "eca397e495aac48cd31b-3071",
+      "id": "eca397e495aac48cd31b-3075",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -23630,7 +23710,7 @@
       "canceled": false
     },
     {
-      "id": "63c2ed8c5c9cb44a79c1-3073",
+      "id": "63c2ed8c5c9cb44a79c1-3077",
       "complexId": "eco-palace",
       "name": "래미안에코팰리스",
       "legalDongCode": "4129010700",
@@ -24170,7 +24250,7 @@
       "canceled": false
     },
     {
-      "id": "934e862ecdea9d691041-3067",
+      "id": "934e862ecdea9d691041-3071",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -24410,7 +24490,7 @@
       "canceled": false
     },
     {
-      "id": "efb113e9a1f2aa3533e0-3193",
+      "id": "efb113e9a1f2aa3533e0-3197",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -24510,7 +24590,7 @@
       "canceled": false
     },
     {
-      "id": "511a0f124ec6322a4836-3075",
+      "id": "511a0f124ec6322a4836-3079",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -24610,7 +24690,7 @@
       "canceled": false
     },
     {
-      "id": "ec97b12cba3a358cb723-3070",
+      "id": "ec97b12cba3a358cb723-3074",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -24790,7 +24870,7 @@
       "canceled": false
     },
     {
-      "id": "3be11c4159ed1add0dc7-3069",
+      "id": "3be11c4159ed1add0dc7-3073",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -25550,7 +25630,7 @@
       "canceled": false
     },
     {
-      "id": "ecb6e5cc8ef79716c240-3078",
+      "id": "ecb6e5cc8ef79716c240-3082",
       "complexId": "eco-palace",
       "name": "래미안에코팰리스",
       "legalDongCode": "4129010700",
@@ -25690,7 +25770,7 @@
       "canceled": false
     },
     {
-      "id": "81e804d2b644f958bd32-3076",
+      "id": "81e804d2b644f958bd32-3080",
       "complexId": "eco-palace",
       "name": "래미안에코팰리스",
       "legalDongCode": "4129010700",
@@ -25810,7 +25890,7 @@
       "canceled": false
     },
     {
-      "id": "f67ede1050d019fbabb5-3194",
+      "id": "f67ede1050d019fbabb5-3198",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -26330,7 +26410,7 @@
       "canceled": false
     },
     {
-      "id": "5ad975e0b1e5c6f41f64-3181",
+      "id": "5ad975e0b1e5c6f41f64-3185",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -26550,7 +26630,7 @@
       "canceled": false
     },
     {
-      "id": "d7f2c9bd33a96e3d1fef-3029",
+      "id": "d7f2c9bd33a96e3d1fef-3033",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -26710,7 +26790,7 @@
       "canceled": false
     },
     {
-      "id": "921c0f27f29a7c06729a-3182",
+      "id": "921c0f27f29a7c06729a-3186",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -26970,7 +27050,7 @@
       "canceled": false
     },
     {
-      "id": "2d54f79368745b517b7d-3022",
+      "id": "2d54f79368745b517b7d-3026",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -27270,7 +27350,7 @@
       "canceled": false
     },
     {
-      "id": "6c7b2a82a40ea1130eb6-3021",
+      "id": "6c7b2a82a40ea1130eb6-3025",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -27330,7 +27410,7 @@
       "canceled": false
     },
     {
-      "id": "6461152c6c0530149041-3025",
+      "id": "6461152c6c0530149041-3029",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -27450,7 +27530,7 @@
       "canceled": false
     },
     {
-      "id": "4609660c9c25ddd9c5c4-3030",
+      "id": "4609660c9c25ddd9c5c4-3034",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -27710,7 +27790,7 @@
       "canceled": false
     },
     {
-      "id": "a85ae72636e6e230f61a-3179",
+      "id": "a85ae72636e6e230f61a-3183",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -27990,7 +28070,7 @@
       "canceled": false
     },
     {
-      "id": "ee7b0af497219cfa95b7-3180",
+      "id": "ee7b0af497219cfa95b7-3184",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -28470,7 +28550,7 @@
       "canceled": false
     },
     {
-      "id": "f36b3ef3a02f0bfb83a5-3032",
+      "id": "f36b3ef3a02f0bfb83a5-3036",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -28610,7 +28690,7 @@
       "canceled": false
     },
     {
-      "id": "23a811e3e1d18d98d38c-3020",
+      "id": "23a811e3e1d18d98d38c-3024",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -28710,7 +28790,7 @@
       "canceled": false
     },
     {
-      "id": "feb04b165b4b9a264cdf-3185",
+      "id": "feb04b165b4b9a264cdf-3189",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -28770,7 +28850,7 @@
       "canceled": false
     },
     {
-      "id": "f83d3a16f087605ebcce-3033",
+      "id": "f83d3a16f087605ebcce-3037",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -28810,7 +28890,7 @@
       "canceled": false
     },
     {
-      "id": "f377a472f7d9df956fee-3187",
+      "id": "f377a472f7d9df956fee-3191",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -28990,7 +29070,7 @@
       "canceled": false
     },
     {
-      "id": "acaf213e7d56ff631c1a-3034",
+      "id": "acaf213e7d56ff631c1a-3038",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -29010,7 +29090,7 @@
       "canceled": false
     },
     {
-      "id": "a79ce8559f7d9295478c-3027",
+      "id": "a79ce8559f7d9295478c-3031",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -29110,7 +29190,7 @@
       "canceled": false
     },
     {
-      "id": "8a74211c098a64518699-3028",
+      "id": "8a74211c098a64518699-3032",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -29210,7 +29290,7 @@
       "canceled": false
     },
     {
-      "id": "504bb04a288eac751491-3186",
+      "id": "504bb04a288eac751491-3190",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -29250,7 +29330,7 @@
       "canceled": false
     },
     {
-      "id": "1e128a066f5a742dac58-3036",
+      "id": "1e128a066f5a742dac58-3040",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -29310,7 +29390,7 @@
       "canceled": false
     },
     {
-      "id": "0f89c9996abbf6493d7f-3035",
+      "id": "0f89c9996abbf6493d7f-3039",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -29610,7 +29690,7 @@
       "canceled": false
     },
     {
-      "id": "9808c84bbf8972426f42-3038",
+      "id": "9808c84bbf8972426f42-3042",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -29650,7 +29730,7 @@
       "canceled": false
     },
     {
-      "id": "89df305a7a8a849c36a1-3031",
+      "id": "89df305a7a8a849c36a1-3035",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -30550,7 +30630,7 @@
       "canceled": false
     },
     {
-      "id": "fcc17cdc8c938955c5b3-3024",
+      "id": "fcc17cdc8c938955c5b3-3028",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -30570,7 +30650,7 @@
       "canceled": false
     },
     {
-      "id": "f065db552b8f1f4d38f4-3026",
+      "id": "f065db552b8f1f4d38f4-3030",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -30830,7 +30910,7 @@
       "canceled": false
     },
     {
-      "id": "4a138e91d715dcad21f4-3041",
+      "id": "4a138e91d715dcad21f4-3045",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -31790,7 +31870,7 @@
       "canceled": false
     },
     {
-      "id": "62f8280da78d0c80aac6-3043",
+      "id": "62f8280da78d0c80aac6-3047",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -31950,7 +32030,7 @@
       "canceled": false
     },
     {
-      "id": "0e2360778c83dacab64c-3023",
+      "id": "0e2360778c83dacab64c-3027",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -32250,7 +32330,7 @@
       "canceled": false
     },
     {
-      "id": "9e23d78755eb38dafe29-3047",
+      "id": "9e23d78755eb38dafe29-3051",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -32270,7 +32350,7 @@
       "canceled": false
     },
     {
-      "id": "82662d0bab7a94a5306c-3183",
+      "id": "82662d0bab7a94a5306c-3187",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -32350,7 +32430,7 @@
       "canceled": false
     },
     {
-      "id": "65c6c364731a2141a304-3042",
+      "id": "65c6c364731a2141a304-3046",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -32450,7 +32530,7 @@
       "canceled": false
     },
     {
-      "id": "1b46b253421a2cf60b1d-3039",
+      "id": "1b46b253421a2cf60b1d-3043",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -32490,7 +32570,7 @@
       "canceled": false
     },
     {
-      "id": "01b3bb8bb3c0d7ff7114-3040",
+      "id": "01b3bb8bb3c0d7ff7114-3044",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -33070,7 +33150,7 @@
       "canceled": false
     },
     {
-      "id": "e762b8e38120c73f3cde-3053",
+      "id": "e762b8e38120c73f3cde-3057",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -33130,7 +33210,7 @@
       "canceled": false
     },
     {
-      "id": "d4201ba9ea4e38afd6e9-3037",
+      "id": "d4201ba9ea4e38afd6e9-3041",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -33450,7 +33530,7 @@
       "canceled": false
     },
     {
-      "id": "23a0eaf9bbf2d9b36654-3046",
+      "id": "23a0eaf9bbf2d9b36654-3050",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -33590,7 +33670,7 @@
       "canceled": false
     },
     {
-      "id": "ee35832534225b371e25-3184",
+      "id": "ee35832534225b371e25-3188",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -33730,7 +33810,7 @@
       "canceled": false
     },
     {
-      "id": "d577b0cf99ba41b93c5f-3050",
+      "id": "d577b0cf99ba41b93c5f-3054",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -33830,7 +33910,7 @@
       "canceled": false
     },
     {
-      "id": "c141a922a7ee5870cd13-3019",
+      "id": "c141a922a7ee5870cd13-3023",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -34010,7 +34090,7 @@
       "canceled": false
     },
     {
-      "id": "a5ffacc9b6efd0194522-3054",
+      "id": "a5ffacc9b6efd0194522-3058",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -34150,7 +34230,7 @@
       "canceled": false
     },
     {
-      "id": "8efd40c67cf1e174ed4e-3018",
+      "id": "8efd40c67cf1e174ed4e-3022",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -34250,7 +34330,7 @@
       "canceled": false
     },
     {
-      "id": "5ae83d4f18943dff1029-3045",
+      "id": "5ae83d4f18943dff1029-3049",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -34970,7 +35050,7 @@
       "canceled": false
     },
     {
-      "id": "9f742be2775f59b0e7d5-3052",
+      "id": "9f742be2775f59b0e7d5-3056",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -35350,7 +35430,7 @@
       "canceled": false
     },
     {
-      "id": "0790ee8222fcae367b52-3049",
+      "id": "0790ee8222fcae367b52-3053",
       "complexId": "central-suite",
       "name": "래미안센트럴스위트",
       "legalDongCode": "4129010900",
@@ -35490,7 +35570,7 @@
       "canceled": false
     },
     {
-      "id": "d38c4dfa994b94b1312e-3189",
+      "id": "d38c4dfa994b94b1312e-3193",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -35550,7 +35630,7 @@
       "canceled": false
     },
     {
-      "id": "aa3bd0b75e2d48337354-3055",
+      "id": "aa3bd0b75e2d48337354-3059",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -35690,7 +35770,7 @@
       "canceled": false
     },
     {
-      "id": "7fa913b590f20af80ac7-3044",
+      "id": "7fa913b590f20af80ac7-3048",
       "complexId": "eco-palace",
       "name": "래미안에코팰리스",
       "legalDongCode": "4129010700",
@@ -35710,7 +35790,7 @@
       "canceled": false
     },
     {
-      "id": "753f61237e47b4a87dcb-3056",
+      "id": "753f61237e47b4a87dcb-3060",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -36390,7 +36470,7 @@
       "canceled": false
     },
     {
-      "id": "19e7d6cccd67a609a58d-3048",
+      "id": "19e7d6cccd67a609a58d-3052",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -36550,7 +36630,7 @@
       "canceled": false
     },
     {
-      "id": "d653c11e6fe7d93a963e-3058",
+      "id": "d653c11e6fe7d93a963e-3062",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -36630,7 +36710,7 @@
       "canceled": false
     },
     {
-      "id": "ad148b0dbcfbb8a1f6a1-3188",
+      "id": "ad148b0dbcfbb8a1f6a1-3192",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -36970,7 +37050,7 @@
       "canceled": false
     },
     {
-      "id": "234114edee1db394d238-3051",
+      "id": "234114edee1db394d238-3055",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -37230,7 +37310,7 @@
       "canceled": false
     },
     {
-      "id": "baf98c2bbe3f3607fc33-3059",
+      "id": "baf98c2bbe3f3607fc33-3063",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -37570,7 +37650,7 @@
       "canceled": false
     },
     {
-      "id": "179a5840a25b5bc2521f-3057",
+      "id": "179a5840a25b5bc2521f-3061",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -38290,7 +38370,7 @@
       "canceled": false
     },
     {
-      "id": "f6875e86d58215beec7a-2978",
+      "id": "f6875e86d58215beec7a-2982",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -38490,7 +38570,7 @@
       "canceled": false
     },
     {
-      "id": "9125bbccaade1a1e85f3-2974",
+      "id": "9125bbccaade1a1e85f3-2978",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -38970,7 +39050,7 @@
       "canceled": false
     },
     {
-      "id": "b26edbb863e46539d4d6-2976",
+      "id": "b26edbb863e46539d4d6-2980",
       "complexId": "central-suite",
       "name": "래미안센트럴스위트",
       "legalDongCode": "4129010900",
@@ -39410,7 +39490,7 @@
       "canceled": false
     },
     {
-      "id": "0b298e13503d634690aa-3173",
+      "id": "0b298e13503d634690aa-3177",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -39470,7 +39550,7 @@
       "canceled": false
     },
     {
-      "id": "dbe9d86d59d6aa6f58cb-2982",
+      "id": "dbe9d86d59d6aa6f58cb-2986",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -40210,7 +40290,7 @@
       "canceled": false
     },
     {
-      "id": "1fed139a7f31e0c97f8b-2979",
+      "id": "1fed139a7f31e0c97f8b-2983",
       "complexId": "ravieno",
       "name": "과천푸르지오라비엔오",
       "legalDongCode": "4129010300",
@@ -40330,7 +40410,7 @@
       "canceled": false
     },
     {
-      "id": "5f661a89dd5c6b75f10c-3174",
+      "id": "5f661a89dd5c6b75f10c-3178",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -40790,7 +40870,7 @@
       "canceled": false
     },
     {
-      "id": "51c1412368061cc75957-2985",
+      "id": "51c1412368061cc75957-2989",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -40850,7 +40930,7 @@
       "canceled": false
     },
     {
-      "id": "3feb83bb361552d587b4-2981",
+      "id": "3feb83bb361552d587b4-2985",
       "complexId": "eco-palace",
       "name": "래미안에코팰리스",
       "legalDongCode": "4129010700",
@@ -40910,7 +40990,7 @@
       "canceled": false
     },
     {
-      "id": "2abb3331e191969639ff-2984",
+      "id": "2abb3331e191969639ff-2988",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -41270,7 +41350,7 @@
       "canceled": false
     },
     {
-      "id": "5777177193587884ae55-2980",
+      "id": "5777177193587884ae55-2984",
       "complexId": "central-suite",
       "name": "래미안센트럴스위트",
       "legalDongCode": "4129010900",
@@ -41670,7 +41750,7 @@
       "canceled": false
     },
     {
-      "id": "4374ced71a1c126aa667-2987",
+      "id": "4374ced71a1c126aa667-2991",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -41870,7 +41950,7 @@
       "canceled": false
     },
     {
-      "id": "08931e0b90197dc7a60f-2988",
+      "id": "08931e0b90197dc7a60f-2992",
       "complexId": "central-suite",
       "name": "래미안센트럴스위트",
       "legalDongCode": "4129010900",
@@ -41930,7 +42010,7 @@
       "canceled": false
     },
     {
-      "id": "f69aeb4d97fa5cf4b603-2977",
+      "id": "f69aeb4d97fa5cf4b603-2981",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -41950,7 +42030,7 @@
       "canceled": false
     },
     {
-      "id": "f65eb48e34cab0a66094-2991",
+      "id": "f65eb48e34cab0a66094-2995",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -42130,7 +42210,7 @@
       "canceled": false
     },
     {
-      "id": "97b1dba464c961c05a5a-2990",
+      "id": "97b1dba464c961c05a5a-2994",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -42150,7 +42230,7 @@
       "canceled": false
     },
     {
-      "id": "971498f5765e8a5d8066-2986",
+      "id": "971498f5765e8a5d8066-2990",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -42530,7 +42610,7 @@
       "canceled": false
     },
     {
-      "id": "8d65d515f71faaddd48d-2973",
+      "id": "8d65d515f71faaddd48d-2977",
       "complexId": "eco-palace",
       "name": "래미안에코팰리스",
       "legalDongCode": "4129010700",
@@ -42650,7 +42730,7 @@
       "canceled": false
     },
     {
-      "id": "429b693489342adede91-2972",
+      "id": "429b693489342adede91-2976",
       "complexId": "eco-palace",
       "name": "래미안에코팰리스",
       "legalDongCode": "4129010700",
@@ -42710,7 +42790,7 @@
       "canceled": false
     },
     {
-      "id": "164314a8bee819b294a4-2989",
+      "id": "164314a8bee819b294a4-2993",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -43310,7 +43390,7 @@
       "canceled": false
     },
     {
-      "id": "efc42d538c01dc9dad1a-2993",
+      "id": "efc42d538c01dc9dad1a-2997",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -43510,7 +43590,7 @@
       "canceled": false
     },
     {
-      "id": "9ce1bc20f9c91fb8e74d-2992",
+      "id": "9ce1bc20f9c91fb8e74d-2996",
       "complexId": "ravieno",
       "name": "과천푸르지오라비엔오",
       "legalDongCode": "4129010300",
@@ -43590,7 +43670,7 @@
       "canceled": false
     },
     {
-      "id": "8b07445b85b74211a38e-3175",
+      "id": "8b07445b85b74211a38e-3179",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -43730,7 +43810,7 @@
       "canceled": false
     },
     {
-      "id": "51a28ebce1df1f2412a9-2995",
+      "id": "51a28ebce1df1f2412a9-2999",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -43790,7 +43870,7 @@
       "canceled": false
     },
     {
-      "id": "2b8ebd9e8ae1567aa851-3176",
+      "id": "2b8ebd9e8ae1567aa851-3180",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -43870,7 +43950,7 @@
       "canceled": false
     },
     {
-      "id": "0d0dddb83603d594ed92-2994",
+      "id": "0d0dddb83603d594ed92-2998",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -44070,7 +44150,7 @@
       "canceled": false
     },
     {
-      "id": "c6edb959c7c81ac5154e-3177",
+      "id": "c6edb959c7c81ac5154e-3181",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -44190,7 +44270,7 @@
       "canceled": false
     },
     {
-      "id": "8872ba90c1f81a3da44d-2975",
+      "id": "8872ba90c1f81a3da44d-2979",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -44510,7 +44590,7 @@
       "canceled": false
     },
     {
-      "id": "04bdaa39799cf20de286-2983",
+      "id": "04bdaa39799cf20de286-2987",
       "complexId": "eco-palace",
       "name": "래미안에코팰리스",
       "legalDongCode": "4129010700",
@@ -44830,7 +44910,7 @@
       "canceled": false
     },
     {
-      "id": "570c1b09e3a929b05cdd-2997",
+      "id": "570c1b09e3a929b05cdd-3001",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -46170,7 +46250,7 @@
       "canceled": false
     },
     {
-      "id": "c3e4055d6ceade7f543f-3178",
+      "id": "c3e4055d6ceade7f543f-3182",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -46270,7 +46350,7 @@
       "canceled": false
     },
     {
-      "id": "f68f5591a09f7ac305d0-3001",
+      "id": "f68f5591a09f7ac305d0-3005",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -46390,7 +46470,7 @@
       "canceled": false
     },
     {
-      "id": "97e6edb879aad5008c95-3002",
+      "id": "97e6edb879aad5008c95-3006",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -46450,7 +46530,7 @@
       "canceled": false
     },
     {
-      "id": "7cb007a602d47cd04861-2996",
+      "id": "7cb007a602d47cd04861-3000",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -46530,7 +46610,7 @@
       "canceled": false
     },
     {
-      "id": "61fde3c56ab548dbe615-2999",
+      "id": "61fde3c56ab548dbe615-3003",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -46650,7 +46730,7 @@
       "canceled": false
     },
     {
-      "id": "2e20a164adf15bb64380-3000",
+      "id": "2e20a164adf15bb64380-3004",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -46690,7 +46770,7 @@
       "canceled": false
     },
     {
-      "id": "19ef99f1fb2ce76645bd-2998",
+      "id": "19ef99f1fb2ce76645bd-3002",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -47210,7 +47290,7 @@
       "canceled": false
     },
     {
-      "id": "2f93c7143aef82973068-3004",
+      "id": "2f93c7143aef82973068-3008",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -47230,7 +47310,7 @@
       "canceled": false
     },
     {
-      "id": "145b712fd73a9e45b4f4-3005",
+      "id": "145b712fd73a9e45b4f4-3009",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -47590,7 +47670,7 @@
       "canceled": false
     },
     {
-      "id": "2c726e2bd0152df49e6f-3007",
+      "id": "2c726e2bd0152df49e6f-3011",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -48270,7 +48350,7 @@
       "canceled": false
     },
     {
-      "id": "343633e6b1601434bde7-3008",
+      "id": "343633e6b1601434bde7-3012",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -48470,7 +48550,7 @@
       "canceled": false
     },
     {
-      "id": "8d655423e44779791147-3010",
+      "id": "8d655423e44779791147-3014",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -48750,7 +48830,7 @@
       "canceled": false
     },
     {
-      "id": "c17934ace7788f07b73e-3011",
+      "id": "c17934ace7788f07b73e-3015",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -49210,7 +49290,7 @@
       "canceled": false
     },
     {
-      "id": "1e561d0914f405ef1d00-3012",
+      "id": "1e561d0914f405ef1d00-3016",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -49310,7 +49390,7 @@
       "canceled": false
     },
     {
-      "id": "fd2f5308f93cbbdd0680-3006",
+      "id": "fd2f5308f93cbbdd0680-3010",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -49510,7 +49590,7 @@
       "canceled": false
     },
     {
-      "id": "a6cbe3b54bfef0375c50-3014",
+      "id": "a6cbe3b54bfef0375c50-3018",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -49690,7 +49770,7 @@
       "canceled": false
     },
     {
-      "id": "233e21f783e950098c95-3013",
+      "id": "233e21f783e950098c95-3017",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -49950,7 +50030,7 @@
       "canceled": false
     },
     {
-      "id": "88248377c3b5f9363c41-3015",
+      "id": "88248377c3b5f9363c41-3019",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -50210,7 +50290,7 @@
       "canceled": false
     },
     {
-      "id": "db7590423f4b478d114f-3016",
+      "id": "db7590423f4b478d114f-3020",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -50310,7 +50390,7 @@
       "canceled": false
     },
     {
-      "id": "8008e4e7adcae4606b6d-3009",
+      "id": "8008e4e7adcae4606b6d-3013",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -50350,7 +50430,7 @@
       "canceled": false
     },
     {
-      "id": "4ebe8b5f09e8ad92cb53-3017",
+      "id": "4ebe8b5f09e8ad92cb53-3021",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -50390,7 +50470,7 @@
       "canceled": false
     },
     {
-      "id": "30493760b9a0f08fdac7-3003",
+      "id": "30493760b9a0f08fdac7-3007",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -50490,7 +50570,7 @@
       "canceled": false
     },
     {
-      "id": "bb37616bc472619684a7-2953",
+      "id": "bb37616bc472619684a7-2957",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -50510,7 +50590,7 @@
       "canceled": false
     },
     {
-      "id": "b04610a4501f119ce913-2956",
+      "id": "b04610a4501f119ce913-2960",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -51010,7 +51090,7 @@
       "canceled": false
     },
     {
-      "id": "dbb798ee3ebfff521ae6-2955",
+      "id": "dbb798ee3ebfff521ae6-2959",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -51030,7 +51110,7 @@
       "canceled": false
     },
     {
-      "id": "d0455d822f8300f453a5-2958",
+      "id": "d0455d822f8300f453a5-2962",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -51190,7 +51270,7 @@
       "canceled": false
     },
     {
-      "id": "61dde03b095154242703-2952",
+      "id": "61dde03b095154242703-2956",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -51310,7 +51390,7 @@
       "canceled": false
     },
     {
-      "id": "0d9ae96a02dd9f113117-2954",
+      "id": "0d9ae96a02dd9f113117-2958",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -51770,7 +51850,7 @@
       "canceled": false
     },
     {
-      "id": "7cdd958f9ec929a3fa95-2960",
+      "id": "7cdd958f9ec929a3fa95-2964",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -51810,7 +51890,7 @@
       "canceled": false
     },
     {
-      "id": "65ed304affe2efbc6f6b-2959",
+      "id": "65ed304affe2efbc6f6b-2963",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -52450,7 +52530,7 @@
       "canceled": false
     },
     {
-      "id": "ae048a17fd97341d30b8-3171",
+      "id": "ae048a17fd97341d30b8-3175",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -52470,7 +52550,7 @@
       "canceled": false
     },
     {
-      "id": "922d33d4fa571745428e-2961",
+      "id": "922d33d4fa571745428e-2965",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -52510,7 +52590,7 @@
       "canceled": false
     },
     {
-      "id": "5be8e9bc746ed5aeb016-2962",
+      "id": "5be8e9bc746ed5aeb016-2966",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -52750,7 +52830,7 @@
       "canceled": false
     },
     {
-      "id": "00cfae5804653584d856-2963",
+      "id": "00cfae5804653584d856-2967",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -52830,7 +52910,7 @@
       "canceled": false
     },
     {
-      "id": "341ea5b2baae13f7243c-2957",
+      "id": "341ea5b2baae13f7243c-2961",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -53030,7 +53110,7 @@
       "canceled": false
     },
     {
-      "id": "cd914855e3bc528538c5-2966",
+      "id": "cd914855e3bc528538c5-2970",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -53050,7 +53130,7 @@
       "canceled": false
     },
     {
-      "id": "09dae2935c93e5f741fd-2967",
+      "id": "09dae2935c93e5f741fd-2971",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -53090,7 +53170,7 @@
       "canceled": false
     },
     {
-      "id": "d489437251f386c31f77-2964",
+      "id": "d489437251f386c31f77-2968",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -53230,7 +53310,7 @@
       "canceled": false
     },
     {
-      "id": "f6fd55fe0dbffd8f449f-3172",
+      "id": "f6fd55fe0dbffd8f449f-3176",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -53250,7 +53330,7 @@
       "canceled": false
     },
     {
-      "id": "f2b698d6e813f951a981-2968",
+      "id": "f2b698d6e813f951a981-2972",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -53550,7 +53630,7 @@
       "canceled": false
     },
     {
-      "id": "772db0069b5c3cfe829d-2969",
+      "id": "772db0069b5c3cfe829d-2973",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -53610,7 +53690,7 @@
       "canceled": false
     },
     {
-      "id": "df13605d8c953175f63c-2965",
+      "id": "df13605d8c953175f63c-2969",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -53910,7 +53990,7 @@
       "canceled": false
     },
     {
-      "id": "4fffeae9b2c244e9329a-3170",
+      "id": "4fffeae9b2c244e9329a-3174",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -54170,7 +54250,7 @@
       "canceled": false
     },
     {
-      "id": "b0402c053c0d1aaac635-2971",
+      "id": "b0402c053c0d1aaac635-2975",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -54230,7 +54310,7 @@
       "canceled": false
     },
     {
-      "id": "53b362b932b4c2bd759c-2970",
+      "id": "53b362b932b4c2bd759c-2974",
       "complexId": "central-suite",
       "name": "래미안센트럴스위트",
       "legalDongCode": "4129010900",
@@ -54550,7 +54630,7 @@
       "canceled": false
     },
     {
-      "id": "bd9c6a37f181bc85f18f-3166",
+      "id": "bd9c6a37f181bc85f18f-3170",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -54610,7 +54690,7 @@
       "canceled": false
     },
     {
-      "id": "1570819e84ae9863a725-2942",
+      "id": "1570819e84ae9863a725-2946",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -54830,7 +54910,7 @@
       "canceled": false
     },
     {
-      "id": "2dc2da75de3fa8e1fe6d-2943",
+      "id": "2dc2da75de3fa8e1fe6d-2947",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -55430,7 +55510,7 @@
       "canceled": false
     },
     {
-      "id": "725893820d6204a7ac8b-3167",
+      "id": "725893820d6204a7ac8b-3171",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -55670,7 +55750,7 @@
       "canceled": false
     },
     {
-      "id": "2866f654bd75e7e23f77-2940",
+      "id": "2866f654bd75e7e23f77-2944",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -56110,7 +56190,7 @@
       "canceled": false
     },
     {
-      "id": "e343dd1a932f91146316-2947",
+      "id": "e343dd1a932f91146316-2951",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -56130,7 +56210,7 @@
       "canceled": false
     },
     {
-      "id": "d761cff38d867cbaa445-2945",
+      "id": "d761cff38d867cbaa445-2949",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -56430,7 +56510,7 @@
       "canceled": false
     },
     {
-      "id": "d8f3ce4f224f8c715739-2946",
+      "id": "d8f3ce4f224f8c715739-2950",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -56930,7 +57010,7 @@
       "canceled": false
     },
     {
-      "id": "c9561a67ea5292907c7f-2944",
+      "id": "c9561a67ea5292907c7f-2948",
       "complexId": "central-summit",
       "name": "센트럴파크푸르지오써밋",
       "legalDongCode": "4129011000",
@@ -56990,7 +57070,7 @@
       "canceled": false
     },
     {
-      "id": "bbe34a6167c85470c3f1-3168",
+      "id": "bbe34a6167c85470c3f1-3172",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -57270,7 +57350,7 @@
       "canceled": false
     },
     {
-      "id": "0500eeeb610d90ac56f6-2941",
+      "id": "0500eeeb610d90ac56f6-2945",
       "complexId": "central-suite",
       "name": "래미안센트럴스위트",
       "legalDongCode": "4129010900",
@@ -57350,7 +57430,7 @@
       "canceled": false
     },
     {
-      "id": "919fb588f0e235e617fa-2948",
+      "id": "919fb588f0e235e617fa-2952",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -57370,7 +57450,7 @@
       "canceled": false
     },
     {
-      "id": "89b5a06751660329a4ba-2951",
+      "id": "89b5a06751660329a4ba-2955",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -57410,7 +57490,7 @@
       "canceled": false
     },
     {
-      "id": "bb330f7d5e11716c9782-2950",
+      "id": "bb330f7d5e11716c9782-2954",
       "complexId": "ravieno",
       "name": "과천푸르지오라비엔오",
       "legalDongCode": "4129010300",
@@ -57710,7 +57790,7 @@
       "canceled": false
     },
     {
-      "id": "52e95abe46a3de81c06f-3169",
+      "id": "52e95abe46a3de81c06f-3173",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -57850,7 +57930,7 @@
       "canceled": false
     },
     {
-      "id": "b6c2a82c8dbec19340f0-2949",
+      "id": "b6c2a82c8dbec19340f0-2953",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -58090,7 +58170,7 @@
       "canceled": false
     },
     {
-      "id": "ba53bb3eae84bd0bc503-2930",
+      "id": "ba53bb3eae84bd0bc503-2934",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -58290,7 +58370,7 @@
       "canceled": false
     },
     {
-      "id": "31f19beb23fc0157f2d2-3163",
+      "id": "31f19beb23fc0157f2d2-3167",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -58670,7 +58750,7 @@
       "canceled": false
     },
     {
-      "id": "e637dba1461ca1e149a2-2931",
+      "id": "e637dba1461ca1e149a2-2935",
       "complexId": "eco-palace",
       "name": "래미안에코팰리스",
       "legalDongCode": "4129010700",
@@ -58830,7 +58910,7 @@
       "canceled": false
     },
     {
-      "id": "8302e4d9823b23878320-2929",
+      "id": "8302e4d9823b23878320-2933",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -58870,7 +58950,7 @@
       "canceled": false
     },
     {
-      "id": "4eb81d944e90d903b50d-2932",
+      "id": "4eb81d944e90d903b50d-2936",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -58910,7 +58990,7 @@
       "canceled": false
     },
     {
-      "id": "4d2e210e2b71eb963d61-2933",
+      "id": "4d2e210e2b71eb963d61-2937",
       "complexId": "ravieno",
       "name": "과천푸르지오라비엔오",
       "legalDongCode": "4129010300",
@@ -59330,7 +59410,7 @@
       "canceled": false
     },
     {
-      "id": "34f50b92d10fb59c2723-2934",
+      "id": "34f50b92d10fb59c2723-2938",
       "complexId": "ravieno",
       "name": "과천푸르지오라비엔오",
       "legalDongCode": "4129010300",
@@ -60290,7 +60370,7 @@
       "canceled": false
     },
     {
-      "id": "c31d0db2f8ff4f325c6e-2935",
+      "id": "c31d0db2f8ff4f325c6e-2939",
       "complexId": "gwacheon-xi",
       "name": "과천자이",
       "legalDongCode": "4129010900",
@@ -60750,7 +60830,7 @@
       "canceled": false
     },
     {
-      "id": "610ff44124f84af4e655-2938",
+      "id": "610ff44124f84af4e655-2942",
       "complexId": "prugio-summit",
       "name": "과천푸르지오써밋",
       "legalDongCode": "4129010700",
@@ -60850,7 +60930,7 @@
       "canceled": false
     },
     {
-      "id": "a74ebeaddee42606ab8b-2936",
+      "id": "a74ebeaddee42606ab8b-2940",
       "complexId": "central-suite",
       "name": "래미안센트럴스위트",
       "legalDongCode": "4129010900",
@@ -61250,7 +61330,7 @@
       "canceled": false
     },
     {
-      "id": "087a1c7606d5d0ce2542-2937",
+      "id": "087a1c7606d5d0ce2542-2941",
       "complexId": "schurr",
       "name": "래미안슈르",
       "legalDongCode": "4129010800",
@@ -61270,7 +61350,7 @@
       "canceled": false
     },
     {
-      "id": "60b9b571a4f273450430-2939",
+      "id": "60b9b571a4f273450430-2943",
       "complexId": "eco-palace",
       "name": "래미안에코팰리스",
       "legalDongCode": "4129010700",
@@ -61770,7 +61850,7 @@
       "canceled": false
     },
     {
-      "id": "c124a48fc635d2f8c3d1-3164",
+      "id": "c124a48fc635d2f8c3d1-3168",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -61990,7 +62070,7 @@
       "canceled": false
     },
     {
-      "id": "806eea565c75534a3a3b-3165",
+      "id": "806eea565c75534a3a3b-3169",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -62630,7 +62710,7 @@
       "canceled": false
     },
     {
-      "id": "f5108a129fe7e78a43df-2924",
+      "id": "f5108a129fe7e78a43df-2928",
       "complexId": "ravieno",
       "name": "과천푸르지오라비엔오",
       "legalDongCode": "4129010300",
@@ -62830,7 +62910,7 @@
       "canceled": false
     },
     {
-      "id": "44cbda16474f59108300-2925",
+      "id": "44cbda16474f59108300-2929",
       "complexId": "ravieno",
       "name": "과천푸르지오라비엔오",
       "legalDongCode": "4129010300",
@@ -63290,7 +63370,7 @@
       "canceled": false
     },
     {
-      "id": "3f7590b1eff4deee3201-3162",
+      "id": "3f7590b1eff4deee3201-3166",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -63310,7 +63390,7 @@
       "canceled": false
     },
     {
-      "id": "223c258b86c865ea2ee9-3161",
+      "id": "223c258b86c865ea2ee9-3165",
       "complexId": "base",
       "name": "동천센트럴자이",
       "legalDongCode": "4146510300",
@@ -63790,7 +63870,7 @@
       "canceled": false
     },
     {
-      "id": "d92dde7f49e54624f492-2927",
+      "id": "d92dde7f49e54624f492-2931",
       "complexId": "weaver",
       "name": "과천위버필드",
       "legalDongCode": "4129010800",
@@ -64110,7 +64190,7 @@
       "canceled": false
     },
     {
-      "id": "74f103fde0831b0729da-2928",
+      "id": "74f103fde0831b0729da-2932",
       "complexId": "eco-palace",
       "name": "래미안에코팰리스",
       "legalDongCode": "4129010700",
@@ -64150,7 +64230,7 @@
       "canceled": false
     },
     {
-      "id": "38a8c0f92b5246a5f7a2-2926",
+      "id": "38a8c0f92b5246a5f7a2-2930",
       "complexId": "eco-palace",
       "name": "래미안에코팰리스",
       "legalDongCode": "4129010700",
