@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "mode": "official",
-  "asOf": "2026-12-16",
-  "updatedAt": "2026-12-16T01:25:06.875331+09:00",
+  "asOf": "2026-12-19",
+  "updatedAt": "2026-12-19T10:40:42.331289+09:00",
   "districtCode": "43760",
   "complexes": [
     {
@@ -20,7 +20,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-19",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -44,7 +44,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-19",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -68,7 +68,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-19",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -92,7 +92,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-19",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -116,7 +116,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-19",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -140,7 +140,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-19",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -164,7 +164,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-19",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -188,7 +188,31 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-19",
+      "sources": [
+        {
+          "label": "국토교통부 공식 실거래",
+          "url": "https://www.data.go.kr/data/15126468/openapi.do"
+        }
+      ],
+      "note": "공식 거래의 지역·법정동·명칭·지번 기준. 세대수는 확인되지 않았습니다."
+    },
+    {
+      "id": "n-8fefecb1899eb9c510c8",
+      "name": "송천",
+      "aliases": [
+        "송천"
+      ],
+      "region": "충청북도 괴산군",
+      "districtCode": "43760",
+      "legalDongCode": "4376025022",
+      "legalDong": "괴산읍 서부리",
+      "jibuns": [
+        "256"
+      ],
+      "households": null,
+      "verification": "api-identity",
+      "checkedAt": "2026-12-19",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -536,7 +560,7 @@
       "canceled": false
     },
     {
-      "id": "ca1c7a53ff03843f8b16-28",
+      "id": "70fde0e204473206ed78-28",
       "complexId": "n-7f77879359ea65b8ed00",
       "legalDongCode": "4376025021",
       "date": "2026-10-28",
@@ -572,7 +596,7 @@
       "canceled": false
     },
     {
-      "id": "e4906e8f70b0fa019abf-31",
+      "id": "51f3b73f43250835766d-31",
       "complexId": "n-be3a1a4b833bf48a0f28",
       "legalDongCode": "4376025022",
       "date": "2026-11-29",
@@ -596,7 +620,19 @@
       "canceled": false
     },
     {
-      "id": "25e228d5b168a4b22cc6-33",
+      "id": "6d0b3bb5ab508394adbe-33",
+      "complexId": "n-8fefecb1899eb9c510c8",
+      "legalDongCode": "4376025022",
+      "date": "2026-12-11",
+      "area": 58.365,
+      "priceManwon": 8700,
+      "floor": "4",
+      "buildYear": 1994,
+      "dealingType": "중개거래",
+      "canceled": false
+    },
+    {
+      "id": "25e228d5b168a4b22cc6-34",
       "complexId": "n-9c6db625fe96669b01e9",
       "legalDongCode": "4376025030",
       "date": "2026-12-14",
