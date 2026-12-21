@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "mode": "official",
-  "asOf": "2026-12-17",
-  "updatedAt": "2026-12-17T11:36:35.683081+09:00",
+  "asOf": "2026-12-21",
+  "updatedAt": "2026-12-21T10:28:39.688817+09:00",
   "districtCode": "12870",
   "complexes": [
     {
@@ -20,7 +20,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-21",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -44,7 +44,7 @@
       ],
       "households": null,
       "verification": "api-identity",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-21",
       "sources": [
         {
           "label": "국토교통부 공식 실거래",
@@ -56,19 +56,7 @@
   ],
   "trades": [
     {
-      "id": "baa01242ba1ce1ecb5bd-0",
-      "complexId": "n-09778992463fedbdd5ba",
-      "legalDongCode": "1287025025",
-      "date": "2025-12-18",
-      "area": 84.9905,
-      "priceManwon": 21500,
-      "floor": "8",
-      "buildYear": 2021,
-      "dealingType": "직거래",
-      "canceled": false
-    },
-    {
-      "id": "cfc70c013d094309eb71-1",
+      "id": "cfc70c013d094309eb71-0",
       "complexId": "n-09778992463fedbdd5ba",
       "legalDongCode": "1287025025",
       "date": "2026-01-21",
@@ -80,7 +68,7 @@
       "canceled": false
     },
     {
-      "id": "fdf0d7de2a4d3e7bd242-2",
+      "id": "fdf0d7de2a4d3e7bd242-1",
       "complexId": "n-09778992463fedbdd5ba",
       "legalDongCode": "1287025025",
       "date": "2026-04-27",
@@ -92,7 +80,7 @@
       "canceled": false
     },
     {
-      "id": "c9d1288065773ae2bebd-3",
+      "id": "c9d1288065773ae2bebd-2",
       "complexId": "n-09778992463fedbdd5ba",
       "legalDongCode": "1287025025",
       "date": "2026-04-04",
@@ -104,7 +92,7 @@
       "canceled": false
     },
     {
-      "id": "62470feda9491f37ad34-4",
+      "id": "62470feda9491f37ad34-3",
       "complexId": "n-52174feb0cdaefd9dec2",
       "legalDongCode": "1287025025",
       "date": "2026-04-15",
@@ -116,7 +104,7 @@
       "canceled": false
     },
     {
-      "id": "d3233c642866efa790f9-5",
+      "id": "d3233c642866efa790f9-4",
       "complexId": "n-09778992463fedbdd5ba",
       "legalDongCode": "1287025025",
       "date": "2026-09-15",
@@ -128,7 +116,7 @@
       "canceled": false
     },
     {
-      "id": "a840c0e60c7e2ae774f7-6",
+      "id": "a840c0e60c7e2ae774f7-5",
       "complexId": "n-09778992463fedbdd5ba",
       "legalDongCode": "1287025025",
       "date": "2026-10-21",
